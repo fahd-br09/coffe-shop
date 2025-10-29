@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BR Coffee Shop - Functionality Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .test-section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .test-button {
+            background: #8B4513;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .test-button:hover {
+            background: #A0522D;
+        }
+        .success {
+            color: #28a745;
+            font-weight: bold;
+        }
+        .error {
+            color: #dc3545;
+            font-weight: bold;
+        }
+        .info {
+            color: #17a2b8;
+            font-weight: bold;
+        }
+        .result {
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 4px;
+            background: #f8f9fa;
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            margin: 10px 0;
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        .cart-count {
+            background: #dc3545;
+            color: white;
+            border-radius: 50%;
+            padding: 2px 8px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔧 BR Coffee Shop - Functionality Test</h1>
+    <p>This page tests the login and cart functionality fixes.</p>
+    
+    <!-- Cart Test Section -->
+    <div class="test-section">
+        <h2>🛒 Cart Functionality Test</h2>
+        <p>Cart Items: <span class="cart-count" id="cart-count">0</span></p>
+        
+        <div class="menu-item">
+            <div>
+                <h4>Test Espresso</h4>
+                <p>Rich, bold shot - $2.50</p>
+            </div>
+            <div>
+                <button class="add-to-cart test-button" data-name="Test Espresso" data-price="2.50">Add to Cart</button>
+                <button class="buy-now test-button" data-name="Test Espresso" data-price="2.50">Buy Now</button>
+            </div>
+        </div>
+        
+        <div class="menu-item">
+            <div>
+                <h4>Test Latte</h4>
+                <p>Smooth and milky - $4.00</p>
+            </div>
+            <div>
+                <button class="add-to-cart test-button" data-name="Test Latte" data-price="4.00">Add to Cart</button>
+                <button class="buy-now test-button" data-name="Test Latte" data-price="4.00">Buy Now</button>
+            </div>
+        </div>
+        
+        <div style="margin-top: 20px;">
+            <button onclick="showCart()" class="test-button">View Cart</button>
+            <button onclick="clearTestCart()" class="test-button">Clear Cart</button>
+        </div>
+        
+        <div id="cart-result" class="result" style="display: none;"></div>
+    </div>
+    
+    <!-- Login Test Section -->
+    <div class="test-section">
+        <h2>🔐 Login Functionality Test</h2>
+        <p>Current User: <span id="current-user">Not logged in</span></p>
+        
+        <div style="margin: 15px 0;">
+            <h4>Test Registration:</h4>
+            <button onclick="testRegister()" class="test-button">Register Test User</button>
+        </div>
+        
+        <div style="margin: 15px 0;">
+            <h4>Test Login:</h4>
+            <button onclick="testLogin()" class="test-button">Login Test User</button>
+        </div>
+        
+        <div style="margin: 15px 0;">
+            <h4>Logout:</h4>
+            <button onclick="testLogout()" class="test-button">Logout</button>
+        </div>
+        
+        <div id="login-result" class="result" style="display: none;"></div>
+    </div>
+    
+    <!-- Admin Test Section -->
+    <div class="test-section">
+        <h2>🔧 Admin Functionality Test</h2>
+        <p>Test admin login with username: <strong>admin</strong>, password: <strong>br2023</strong></p>
+        
+        <div style="margin: 15px 0;">
+            <input type="text" id="admin-user" placeholder="Username" value="admin" style="padding: 8px; margin: 5px;">
+            <input type="password" id="admin-pass" placeholder="Password" value="br2023" style="padding: 8px; margin: 5px;">
+            <button onclick="testAdminLogin()" class="test-button">Test Admin Login</button>
+        </div>
+        
+        <div id="admin-result" class="result" style="display: none;"></div>
+    </div>
+    
+    <!-- Load our working fix -->
+    <script src="working-fix.js"></script>
+    
+    <script>
+        // Test functions
+        function updateCartDisplay() {
+            const cartCount = document.getElementById('cart-count');
+            const totalItems = window.cart ? window.cart.reduce((sum, item) => sum + item.quantity, 0) : 0;
+            cartCount.textContent = totalItems;
+        }
+        
+        function updateUserDisplay() {
+            const currentUserSpan = document.getElementById('current-user');
+            if (window.currentUser) {
+                currentUserSpan.textContent = window.currentUser.name;
+                currentUserSpan.className = 'success';
+            } else {
+                currentUserSpan.textContent = 'Not logged in';
+                currentUserSpan.className = 'info';
+            }
+        }
+        
+        function showCart() {
+            const result = document.getElementById('cart-result');
+            result.style.display = 'block';
+            
+            if (window.cart && window.cart.length > 0) {
+                const total = window.cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+                result.innerHTML = `
+                    <h4>Cart Contents:</h4>
+                    ${window.cart.map(item => `
+                        <div>• ${item.name} x${item.quantity} = $${(item.price * item.quantity).toFixed(2)}</div>
+                    `).join('')}
+                    <div style="margin-top: 10px; font-weight: bold;">Total: $${total.toFixed(2)}</div>
+                `;
+                result.className = 'result success';
+            } else {
+                result.innerHTML = '<div>Cart is empty</div>';
+                result.className = 'result info';
+            }
+        }
+        
+        function clearTestCart() {
+            if (typeof clearCart === 'function') {
+                clearCart();
+                updateCartDisplay();
+            } else {
+                alert('clearCart function not available');
+            }
+        }
+        
+        function testRegister() {
+            const result = document.getElementById('login-result');
+            result.style.display = 'block';
+            
+            if (typeof handleRegister === 'function') {
+                const success = handleRegister('Test User', 'test@test.com', '555-1234', '123456', '123456');
+                if (success) {
+                    result.innerHTML = '<div class="success">✅ Registration successful!</div>';
+                    updateUserDisplay();
+                } else {
+                    result.innerHTML = '<div class="error">❌ Registration failed</div>';
+                }
+            } else {
+                result.innerHTML = '<div class="error">❌ handleRegister function not available</div>';
+            }
+        }
+        
+        function testLogin() {
+            const result = document.getElementById('login-result');
+            result.style.display = 'block';
+            
+            if (typeof handleLogin === 'function') {
+                const success = handleLogin('test@test.com', '123456');
+                if (success) {
+                    result.innerHTML = '<div class="success">✅ Login successful!</div>';
+                    updateUserDisplay();
+                } else {
+                    result.innerHTML = '<div class="error">❌ Login failed - try registering first</div>';
+                }
+            } else {
+                result.innerHTML = '<div class="error">❌ handleLogin function not available</div>';
+            }
+        }
+        
+        function testLogout() {
+            const result = document.getElementById('login-result');
+            result.style.display = 'block';
+            
+            if (typeof logout === 'function') {
+                logout();
+                result.innerHTML = '<div class="info">ℹ️ Logged out successfully</div>';
+                updateUserDisplay();
+            } else {
+                result.innerHTML = '<div class="error">❌ logout function not available</div>';
+            }
+        }
+        
+        function testAdminLogin() {
+            const result = document.getElementById('admin-result');
+            const username = document.getElementById('admin-user').value;
+            const password = document.getElementById('admin-pass').value;
+            
+            result.style.display = 'block';
+            
+            if (username === 'admin' && password === 'br2023') {
+                result.innerHTML = '<div class="success">✅ Admin credentials are correct!</div>';
+            } else {
+                result.innerHTML = '<div class="error">❌ Invalid admin credentials</div>';
+            }
+        }
+        
+        // Initialize display
+        document.addEventListener('DOMContentLoaded', function() {
+            updateCartDisplay();
+            updateUserDisplay();
+            
+            // Update displays when cart changes
+            setInterval(() => {
+                updateCartDisplay();
+                updateUserDisplay();
+            }, 1000);
+            
+            console.log('🧪 Test page loaded');
+            console.log('Available functions:', {
+                addToCart: typeof addToCart,
+                handleLogin: typeof handleLogin,
+                handleRegister: typeof handleRegister,
+                logout: typeof logout,
+                clearCart: typeof clearCart
+            });
+        });
+    </script>
+</body>
+</html>

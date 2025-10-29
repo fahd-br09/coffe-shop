@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BR - Premium Coffee Shop</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="gallery-styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+      <div class="loading-content">
+        <div class="coffee-loader">
+          <div class="coffee-cup-loader">
+            <div class="coffee-steam">
+              <div class="steam-line steam-1"></div>
+              <div class="steam-line steam-2"></div>
+              <div class="steam-line steam-3"></div>
+            </div>
+          </div>
+        </div>
+        <div class="loading-text">
+          <h1 class="brand-name">BR</h1>
+          <p class="loading-subtitle">Brewing Excellence</p>
+          <div class="loading-dots">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <div class="logo-container">
+            <div class="logo-icon">
+              <div class="coffee-bean bean-1"></div>
+              <div class="coffee-bean bean-2"></div>
+            </div>
+            <h2>BR</h2>
+          </div>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#" id="admin-link">Admin</a></li>
+          <li>
+            <a href="#" id="cart-link" class="cart-link">
+              <span class="cart-icon">🛒</span>
+              <span class="cart-count">0</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" id="login-link" class="login-link">
+              <span id="user-status">Login</span>
+            </a>
+          </li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Welcome to BR</h1>
+        <p>
+          Where every cup tells a story of passion, quality, and craftsmanship
+        </p>
+        <button class="cta-button">Explore Our Menu</button>
+      </div>
+      <div class="hero-image">
+        <div class="coffee-cup"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>Our Story</h2>
+            <p>
+              Founded in 2015, Brew & Bean has been serving the finest coffee to
+              our community. We source our beans directly from farmers around
+              the world, ensuring fair trade and exceptional quality in every
+              cup.
+            </p>
+            <p>
+              Our passionate baristas craft each drink with precision and care,
+              creating an experience that goes beyond just great coffee.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <h3>50+</h3>
+              <p>Coffee Varieties</p>
+            </div>
+            <div class="stat">
+              <h3>10k+</h3>
+              <p>Happy Customers</p>
+            </div>
+            <div class="stat">
+              <h3>8</h3>
+              <p>Years Experience</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coffee Shop Gallery Section -->
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <div class="gallery-header">
+          <h2>Experience BR Coffee Shop</h2>
+          <p>Step into our cozy atmosphere and discover the perfect blend of comfort and quality</p>
+        </div>
+        
+        <div class="gallery-grid">
+          <!-- Coffee Shop Interior -->
+          <div class="gallery-item large">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&h=400&fit=crop&crop=center" alt="BR Coffee Shop Interior" class="gallery-image" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-content">
+                <h3>Cozy Interior</h3>
+                <p>Warm, inviting space perfect for work or relaxation</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Barista at Work -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=300&fit=crop&crop=center" alt="Expert Barista" class="gallery-image" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-content">
+                <h3>Expert Baristas</h3>
+                <p>Skilled craftspeople creating your perfect cup</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Coffee Art -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=400&h=300&fit=crop&crop=center" alt="Latte Art" class="gallery-image" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-content">
+                <h3>Latte Art</h3>
+                <p>Beautiful designs in every cup</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Coffee Beans -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=300&fit=crop&crop=center" alt="Premium Coffee Beans" class="gallery-image" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-content">
+                <h3>Premium Beans</h3>
+                <p>Sourced directly from the world's finest farms</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Coffee Equipment -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=300&fit=crop&crop=center" alt="Professional Equipment" class="gallery-image" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-content">
+                <h3>Pro Equipment</h3>
+                <p>State-of-the-art brewing technology</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Outdoor Seating -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=400&h=300&fit=crop&crop=center" alt="Outdoor Seating" class="gallery-image" loading="lazy">
+            <div class="gallery-overlay">
+              <div class="gallery-content">
+                <h3>Outdoor Seating</h3>
+                <p>Enjoy your coffee in the fresh air</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Coffee Process Timeline -->
+        <div class="coffee-process">
+          <h3>From Bean to Cup</h3>
+          <div class="process-steps">
+            <div class="process-step">
+              <div class="step-icon">🌱</div>
+              <h4>Sourcing</h4>
+              <p>We select the finest beans from sustainable farms worldwide</p>
+            </div>
+            <div class="process-step">
+              <div class="step-icon">🔥</div>
+              <h4>Roasting</h4>
+              <p>Our master roasters bring out the unique flavors in each bean</p>
+            </div>
+            <div class="process-step">
+              <div class="step-icon">⚡</div>
+              <h4>Grinding</h4>
+              <p>Fresh ground to order for maximum flavor and aroma</p>
+            </div>
+            <div class="process-step">
+              <div class="step-icon">☕</div>
+              <h4>Brewing</h4>
+              <p>Expert baristas craft your perfect cup with precision and care</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+      <div class="container">
+        <!-- Search Bar -->
+        <div class="menu-search">
+          <input type="text" id="menu-search-input" placeholder="Search for coffee, pastries..." />
+          <button class="search-btn">Search</button>
+        </div>
+
+        <!-- Today's Deals Section -->
+        <div class="deals-section">
+          <h2>Today's Deals</h2>
+          <div class="deals-carousel">
+            <button class="carousel-btn prev" id="deals-prev">‹</button>
+            <div class="deals-container">
+              <div class="deal-card">
+                <div class="deal-image" data-item="latte">
+                  <img src="https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=400&h=300&fit=crop&crop=center" alt="Latte Deal" class="deal-item-image" loading="lazy">
+                  <div class="deal-badge">20% OFF</div>
+                </div>
+                <div class="deal-info">
+                  <h3>Latte</h3>
+                  <div class="deal-price">
+                    <span class="current-price">$3.20</span>
+                    <span class="original-price">$4.00</span>
+                  </div>
+                  <p class="deal-ends">Ends in: 02:22</p>
+                  <div class="deal-actions">
+                    <button class="add-to-cart-deal" data-name="Latte" data-price="3.20">Add to Cart</button>
+                    <button class="buy-now-deal" data-name="Latte" data-price="3.20">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+              
+              <div class="deal-card">
+                <div class="deal-image" data-item="mocha">
+                  <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=300&fit=crop&crop=center" alt="Mocha Deal" class="deal-item-image" loading="lazy" onerror="this.style.display='none'">
+                  <div class="deal-badge">20% OFF</div>
+                </div>
+                <div class="deal-info">
+                  <h3>Mocha</h3>
+                  <div class="deal-price">
+                    <span class="current-price">$3.60</span>
+                    <span class="original-price">$4.50</span>
+                  </div>
+                  <p class="deal-ends">Ends in: 03:15</p>
+                  <div class="deal-actions">
+                    <button class="add-to-cart-deal" data-name="Mocha" data-price="3.60">Add to Cart</button>
+                    <button class="buy-now-deal" data-name="Mocha" data-price="3.60">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+              
+              <div class="deal-card">
+                <div class="deal-image" data-item="cold-brew">
+                  <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop&crop=center" alt="Nitro Cold Brew Deal" class="deal-item-image" loading="lazy" onerror="this.style.display='none'">
+                  <div class="deal-badge">20% OFF</div>
+                </div>
+                <div class="deal-info">
+                  <h3>Nitro Cold Brew</h3>
+                  <div class="deal-price">
+                    <span class="current-price">$3.60</span>
+                    <span class="original-price">$4.50</span>
+                  </div>
+                  <p class="deal-ends">Ends in: 01:35</p>
+                  <div class="deal-actions">
+                    <button class="add-to-cart-deal" data-name="Nitro Cold Brew" data-price="3.60">Add to Cart</button>
+                    <button class="buy-now-deal" data-name="Nitro Cold Brew" data-price="3.60">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+              
+              <div class="deal-card">
+                <div class="deal-image" data-item="frappuccino">
+                  <img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=400&h=300&fit=crop&crop=center" alt="Frappé Deal" class="deal-item-image" loading="lazy">
+                  <div class="deal-badge">20% OFF</div>
+                </div>
+                <div class="deal-info">
+                  <h3>Frappé</h3>
+                  <div class="deal-price">
+                    <span class="current-price">$4.96</span>
+                    <span class="original-price">$6.20</span>
+                  </div>
+                  <p class="deal-ends">Ends in: 05:20</p>
+                  <div class="deal-actions">
+                    <button class="add-to-cart-deal" data-name="Frappé" data-price="4.96">Add to Cart</button>
+                    <button class="buy-now-deal" data-name="Frappé" data-price="4.96">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+            </div>
+            <button class="carousel-btn next" id="deals-next">›</button>
+          </div>
+        </div>
+
+        <!-- Main Menu Section -->
+        <div class="main-menu-section">
+          <h2>Our Coffee Selection</h2>
+          <div class="menu-categories">
+            <button class="category-btn active" data-category="hot">Hot Beverages</button>
+            <button class="category-btn" data-category="cold">Cold Beverages</button>
+            <button class="category-btn" data-category="food">Food</button>
+          </div>
+
+          <!-- Hot Beverages -->
+          <div class="menu-category" id="hot">
+            <h3>Our Hot Beverages</h3>
+            <div class="menu-grid">
+              <div class="menu-card">
+                <div class="card-image" data-item="espresso">
+                  <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=400&h=300&fit=crop&crop=center" alt="Espresso" class="menu-item-image" loading="lazy">
+                </div>
+                <div class="card-content">
+                  <h4>Espresso</h4>
+                  <p class="card-description">Rich, bold shot of our signature blend</p>
+                  <p class="card-price">$2.50</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Espresso" data-price="2.50">Add to Cart</button>
+                    <button class="buy-now" data-name="Espresso" data-price="2.50">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+
+              <div class="menu-card">
+                <div class="card-image" data-item="cappuccino">
+                  <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&h=300&fit=crop&crop=center" alt="Cappuccino" class="menu-item-image" loading="lazy" onerror="this.style.display='none'">
+                </div>
+                <div class="card-content">
+                  <h4>Cappuccino</h4>
+                  <p class="card-description">Perfect balance of espresso, steamed milk, and foam</p>
+                  <p class="card-price">$3.50</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Cappuccino" data-price="3.50">Add to Cart</button>
+                    <button class="buy-now" data-name="Cappuccino" data-price="3.50">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+
+              <div class="menu-card">
+                <div class="card-image" data-item="latte">
+                  <img src="https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=400&h=300&fit=crop&crop=center" alt="Latte" class="menu-item-image" loading="lazy" onerror="this.style.display='none'">
+                </div>
+                <div class="card-content">
+                  <h4>Latte</h4>
+                  <p class="card-description">Smooth and milky, a comforting coffee drink with a velvety texture</p>
+                  <p class="card-price">$4.00</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Latte" data-price="4.00">Add to Cart</button>
+                    <button class="buy-now" data-name="Latte" data-price="4.00">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+
+              <div class="menu-card">
+                <div class="card-image" data-item="mocha">
+                  <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=300&fit=crop&crop=center" alt="Mocha" class="menu-item-image" loading="lazy" onerror="this.style.display='none'">
+                </div>
+                <div class="card-content">
+                  <h4>Mocha</h4>
+                  <p class="card-description">Rich espresso with chocolate and steamed milk</p>
+                  <p class="card-price">$4.25</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Mocha" data-price="4.25">Add to Cart</button>
+                    <button class="buy-now" data-name="Mocha" data-price="4.25">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+
+              <div class="menu-card">
+                <div class="card-image" data-item="americano">
+                  <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=400&h=300&fit=crop&crop=center" alt="Americano" class="menu-item-image" loading="lazy" onerror="this.style.display='none'">
+                </div>
+                <div class="card-content">
+                  <h4>Americano</h4>
+                  <p class="card-description">Espresso shots with hot water for a clean, strong taste</p>
+                  <p class="card-price">$3.00</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Americano" data-price="3.00">Add to Cart</button>
+                    <button class="buy-now" data-name="Americano" data-price="3.00">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+
+              <div class="menu-card">
+                <div class="card-image" data-item="macchiato">
+                  <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=400&h=300&fit=crop&crop=center" alt="Macchiato" class="menu-item-image" loading="lazy" onerror="this.style.display='none'">
+                </div>
+                <div class="card-content">
+                  <h4>Macchiato</h4>
+                  <p class="card-description">Espresso "marked" with a dollop of foamed milk</p>
+                  <p class="card-price">$3.75</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Macchiato" data-price="3.75">Add to Cart</button>
+                    <button class="buy-now" data-name="Macchiato" data-price="3.75">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cold Beverages -->
+          <div class="menu-category hidden" id="cold">
+            <h3>Our Cold Beverages</h3>
+            <div class="menu-grid">
+              <div class="menu-card">
+                <div class="card-image" data-item="iced-coffee">
+                  <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400&h=300&fit=crop&crop=center" alt="Iced Coffee" class="menu-item-image" loading="lazy">
+                </div>
+                <div class="card-content">
+                  <h4>Iced Coffee</h4>
+                  <p class="card-description">Refreshing cold coffee served over ice</p>
+                  <p class="card-price">$3.25</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Iced Coffee" data-price="3.25">Add to Cart</button>
+                    <button class="buy-now" data-name="Iced Coffee" data-price="3.25">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+
+              <div class="menu-card">
+                <div class="card-image" data-item="cold-brew">
+                  <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop&crop=center" alt="Cold Brew" class="menu-item-image" loading="lazy">
+                </div>
+                <div class="card-content">
+                  <h4>Cold Brew</h4>
+                  <p class="card-description">Smooth, slow-steeped coffee concentrate</p>
+                  <p class="card-price">$3.75</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Cold Brew" data-price="3.75">Add to Cart</button>
+                    <button class="buy-now" data-name="Cold Brew" data-price="3.75">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+
+              <div class="menu-card">
+                <div class="card-image" data-item="frappuccino">
+                  <img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=400&h=300&fit=crop&crop=center" alt="Frappuccino" class="menu-item-image" loading="lazy">
+                </div>
+                <div class="card-content">
+                  <h4>Frappuccino</h4>
+                  <p class="card-description">Blended iced coffee drink with whipped cream</p>
+                  <p class="card-price">$4.50</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Frappuccino" data-price="4.50">Add to Cart</button>
+                    <button class="buy-now" data-name="Frappuccino" data-price="4.50">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+
+              <div class="menu-card">
+                <div class="card-image" data-item="iced-latte">
+                  <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400&h=300&fit=crop&crop=center" alt="Iced Latte" class="menu-item-image" loading="lazy">
+                </div>
+                <div class="card-content">
+                  <h4>Iced Latte</h4>
+                  <p class="card-description">Creamy espresso with cold milk over ice</p>
+                  <p class="card-price">$4.25</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Iced Latte" data-price="4.25">Add to Cart</button>
+                    <button class="buy-now" data-name="Iced Latte" data-price="4.25">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+
+              <div class="menu-card">
+                <div class="card-image" data-item="iced-mocha">
+                  <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=300&fit=crop&crop=center" alt="Iced Mocha" class="menu-item-image" loading="lazy">
+                </div>
+                <div class="card-content">
+                  <h4>Iced Mocha</h4>
+                  <p class="card-description">Rich chocolate and espresso served cold</p>
+                  <p class="card-price">$4.75</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Iced Mocha" data-price="4.75">Add to Cart</button>
+                    <button class="buy-now" data-name="Iced Mocha" data-price="4.75">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Food -->
+          <div class="menu-category hidden" id="food">
+            <h3>Our Food Selection</h3>
+            <div class="menu-grid">
+              <div class="menu-card">
+                <div class="card-image" data-item="croissant">
+                  <img src="https://images.unsplash.com/photo-1555507036-ab794f4afe5e?w=400&h=300&fit=crop&crop=center" alt="Croissant" class="menu-item-image" loading="lazy">
+                </div>
+                <div class="card-content">
+                  <h4>Croissant</h4>
+                  <p class="card-description">Buttery, flaky pastry baked fresh daily</p>
+                  <p class="card-price">$2.75</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Croissant" data-price="2.75">Add to Cart</button>
+                    <button class="buy-now" data-name="Croissant" data-price="2.75">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+
+              <div class="menu-card">
+                <div class="card-image" data-item="muffin">
+                  <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=400&h=300&fit=crop&crop=center" alt="Blueberry Muffin" class="menu-item-image" loading="lazy">
+                </div>
+                <div class="card-content">
+                  <h4>Blueberry Muffin</h4>
+                  <p class="card-description">Fresh baked muffin bursting with blueberries</p>
+                  <p class="card-price">$3.25</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Blueberry Muffin" data-price="3.25">Add to Cart</button>
+                    <button class="buy-now" data-name="Blueberry Muffin" data-price="3.25">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+
+              <div class="menu-card">
+                <div class="card-image" data-item="sandwich">
+                  <img src="https://images.unsplash.com/photo-1553909489-cd47e0ef937f?w=400&h=300&fit=crop&crop=center" alt="Club Sandwich" class="menu-item-image" loading="lazy">
+                </div>
+                <div class="card-content">
+                  <h4>Club Sandwich</h4>
+                  <p class="card-description">Triple-decker sandwich with turkey, bacon, and fresh vegetables</p>
+                  <p class="card-price">$6.50</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Club Sandwich" data-price="6.50">Add to Cart</button>
+                    <button class="buy-now" data-name="Club Sandwich" data-price="6.50">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+
+              <div class="menu-card">
+                <div class="card-image" data-item="bagel">
+                  <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=300&fit=crop&crop=center" alt="Everything Bagel" class="menu-item-image" loading="lazy">
+                </div>
+                <div class="card-content">
+                  <h4>Everything Bagel</h4>
+                  <p class="card-description">Fresh bagel with cream cheese and everything seasoning</p>
+                  <p class="card-price">$3.75</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Everything Bagel" data-price="3.75">Add to Cart</button>
+                    <button class="buy-now" data-name="Everything Bagel" data-price="3.75">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+
+              <div class="menu-card">
+                <div class="card-image" data-item="cookie">
+                  <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&h=300&fit=crop&crop=center" alt="Chocolate Chip Cookie" class="menu-item-image" loading="lazy">
+                </div>
+                <div class="card-content">
+                  <h4>Chocolate Chip Cookie</h4>
+                  <p class="card-description">Warm, gooey chocolate chip cookie baked fresh</p>
+                  <p class="card-price">$2.25</p>
+                  <div class="card-actions">
+                    <button class="add-to-cart" data-name="Chocolate Chip Cookie" data-price="2.25">Add to Cart</button>
+                    <button class="buy-now" data-name="Chocolate Chip Cookie" data-price="2.25">Buy Now</button>
+                  </div>
+                </div>
+                <div class="favorite-btn">♡</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Visit Us</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="info-item">
+              <h3>Location</h3>
+              <p>
+                123 Coffee Street<br />Downtown District<br />City, State 12345
+              </p>
+            </div>
+            <div class="info-item">
+              <h3>Hours</h3>
+              <p>
+                Monday - Friday: 6:00 AM - 8:00 PM<br />
+                Saturday - Sunday: 7:00 AM - 9:00 PM
+              </p>
+            </div>
+            <div class="info-item">
+              <h3>Contact</h3>
+              <p>
+                Phone: (555) 123-4567<br />
+                Email: hello@brcoffee.com
+              </p>
+            </div>
+          </div>
+          <div class="contact-form">
+            <h3>Get in Touch</h3>
+            <form>
+              <input type="text" placeholder="Your Name" required />
+              <input type="email" placeholder="Your Email" required />
+              <textarea placeholder="Your Message" rows="5" required></textarea>
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Login/Register Modal -->
+    <div id="auth-modal" class="auth-modal hidden">
+      <div class="auth-overlay"></div>
+      <div class="auth-content">
+        <div class="auth-header">
+          <h2 id="auth-title">Login to BR</h2>
+          <button class="close-auth" id="close-auth">&times;</button>
+        </div>
+        
+        <!-- Login Form -->
+        <div class="auth-form-container" id="login-container">
+          <form id="login-form-user" class="auth-form">
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" id="login-email" required>
+            </div>
+            <div class="form-group">
+              <label>Password</label>
+              <input type="password" id="login-password" required>
+            </div>
+            <button type="submit" class="auth-btn">Login</button>
+          </form>
+          <p class="auth-switch">
+            Don't have an account? 
+            <a href="#" id="show-register">Register here</a>
+          </p>
+        </div>
+        
+        <!-- Register Form -->
+        <div class="auth-form-container hidden" id="register-container">
+          <form id="register-form" class="auth-form">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" id="register-name" required>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" id="register-email" required>
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" id="register-phone" required>
+            </div>
+            <div class="form-group">
+              <label>Password</label>
+              <input type="password" id="register-password" required minlength="6">
+            </div>
+            <div class="form-group">
+              <label>Confirm Password</label>
+              <input type="password" id="register-confirm-password" required>
+            </div>
+            <button type="submit" class="auth-btn">Register</button>
+          </form>
+          <p class="auth-switch">
+            Already have an account? 
+            <a href="#" id="show-login">Login here</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="cart-modal hidden">
+      <div class="cart-overlay"></div>
+      <div class="cart-content">
+        <div class="cart-header">
+          <h2>Your Order</h2>
+          <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        
+        <div class="cart-items" id="cart-items">
+          <p class="empty-cart">Your cart is empty</p>
+        </div>
+        
+        <div class="cart-footer">
+          <div class="cart-total">
+            <strong>Total: $<span id="cart-total">0.00</span></strong>
+          </div>
+          <div class="cart-actions">
+            <button class="clear-cart" id="clear-cart">Clear Cart</button>
+            <button class="checkout-btn" id="checkout-btn">Checkout</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="checkout-modal hidden">
+      <div class="checkout-overlay"></div>
+      <div class="checkout-content">
+        <div class="checkout-header">
+          <h2>Checkout</h2>
+          <button class="close-checkout" id="close-checkout">&times;</button>
+        </div>
+        
+        <form id="checkout-form" class="checkout-form">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="customer-name" required>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="customer-email" required>
+          </div>
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" id="customer-phone" required>
+          </div>
+          <div class="form-group">
+            <label>Order Type</label>
+            <select id="order-type" required>
+              <option value="">Select...</option>
+              <option value="pickup">Pickup</option>
+              <option value="delivery">Delivery</option>
+            </select>
+          </div>
+          <div class="form-group delivery-address hidden">
+            <label>Delivery Address</label>
+            <textarea id="delivery-address" rows="3"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Special Instructions</label>
+            <textarea id="special-instructions" rows="2"></textarea>
+          </div>
+          
+          <div class="payment-section">
+            <h3>Payment Method</h3>
+            <div class="payment-methods">
+              <div class="payment-option">
+                <input type="radio" id="credit-card" name="payment-method" value="credit-card" required>
+                <label for="credit-card" class="payment-label">
+                  <span class="payment-icon">💳</span>
+                  Credit/Debit Card
+                </label>
+              </div>
+              <div class="payment-option">
+                <input type="radio" id="paypal" name="payment-method" value="paypal">
+                <label for="paypal" class="payment-label">
+                  <span class="payment-icon">🅿️</span>
+                  PayPal
+                </label>
+              </div>
+              <div class="payment-option">
+                <input type="radio" id="apple-pay" name="payment-method" value="apple-pay">
+                <label for="apple-pay" class="payment-label">
+                  <span class="payment-icon">📱</span>
+                  Apple Pay
+                </label>
+              </div>
+              <div class="payment-option">
+                <input type="radio" id="cash" name="payment-method" value="cash">
+                <label for="cash" class="payment-label">
+                  <span class="payment-icon">💵</span>
+                  Cash (Pickup Only)
+                </label>
+              </div>
+            </div>
+            
+            <!-- Credit Card Details -->
+            <div class="card-details hidden" id="card-details">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Card Number</label>
+                  <input type="text" id="card-number" placeholder="1234 5678 9012 3456" maxlength="19">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Expiry Date</label>
+                  <input type="text" id="card-expiry" placeholder="MM/YY" maxlength="5">
+                </div>
+                <div class="form-group">
+                  <label>CVV</label>
+                  <input type="text" id="card-cvv" placeholder="123" maxlength="4">
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Cardholder Name</label>
+                <input type="text" id="card-name" placeholder="John Doe">
+              </div>
+            </div>
+          </div>
+          
+          <div class="order-summary">
+            <h3>Order Summary</h3>
+            <div id="checkout-items"></div>
+            <div class="order-fees">
+              <div class="fee-line">
+                <span>Subtotal:</span>
+                <span>$<span id="subtotal">0.00</span></span>
+              </div>
+              <div class="fee-line delivery-fee hidden">
+                <span>Delivery Fee:</span>
+                <span>$<span id="delivery-fee">2.99</span></span>
+              </div>
+              <div class="fee-line">
+                <span>Tax (8.5%):</span>
+                <span>$<span id="tax-amount">0.00</span></span>
+              </div>
+            </div>
+            <div class="checkout-total">
+              <strong>Total: $<span id="checkout-total">0.00</span></strong>
+            </div>
+          </div>
+          
+          <button type="submit" class="place-order-btn">
+            <span class="btn-text">Place Order & Pay</span>
+            <span class="btn-loading hidden">Processing...</span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Admin Panel -->
+    <div id="admin-panel" class="admin-panel hidden">
+      <div class="admin-overlay"></div>
+      <div class="admin-content">
+        <div class="admin-header">
+          <h2>BR Admin Panel</h2>
+          <button class="close-admin" id="close-admin">&times;</button>
+        </div>
+
+        <div class="admin-login" id="admin-login">
+          <h3>Admin Login</h3>
+          <form id="login-form">
+            <input
+              type="text"
+              id="admin-username"
+              placeholder="Username"
+              required
+            />
+            <input
+              type="password"
+              id="admin-password"
+              placeholder="Password"
+              required
+            />
+            <button type="submit">Login</button>
+          </form>
+        </div>
+
+        <div class="admin-dashboard hidden" id="admin-dashboard">
+          <div class="admin-tabs">
+            <button class="tab-btn active" data-tab="menu-management">
+              Menu
+            </button>
+            <button class="tab-btn" data-tab="orders">Orders</button>
+            <button class="tab-btn" data-tab="analytics">Analytics</button>
+            <button class="tab-btn" data-tab="settings">Settings</button>
+          </div>
+
+          <div class="tab-content">
+            <!-- Menu Management Tab -->
+            <div class="tab-panel active" id="menu-management">
+              <h3>Menu Management</h3>
+              <div class="add-item-form">
+                <h4>Add New Item</h4>
+                <form id="add-menu-item">
+                  <input
+                    type="text"
+                    id="item-name"
+                    placeholder="Item Name"
+                    required
+                  />
+                  <textarea
+                    id="item-description"
+                    placeholder="Description"
+                    required
+                  ></textarea>
+                  <input
+                    type="number"
+                    id="item-price"
+                    placeholder="Price"
+                    step="0.01"
+                    required
+                  />
+                  <select id="item-category" required>
+                    <option value="">Select Category</option>
+                    <option value="coffee">Coffee</option>
+                    <option value="pastries">Pastries</option>
+                    <option value="cold">Cold Drinks</option>
+                  </select>
+                  <button type="submit">Add Item</button>
+                </form>
+              </div>
+
+              <div class="menu-list">
+                <h4>Current Menu Items</h4>
+                <div id="admin-menu-items"></div>
+              </div>
+            </div>
+
+            <!-- Orders Tab -->
+            <div class="tab-panel" id="orders">
+              <h3>Recent Orders</h3>
+              <div class="orders-list">
+                <div class="order-item">
+                  <div class="order-info">
+                    <span class="order-id">#001</span>
+                    <span class="order-time">10:30 AM</span>
+                    <span class="order-customer">John Doe</span>
+                  </div>
+                  <div class="order-items">2x Latte, 1x Croissant</div>
+                  <div class="order-total">$12.75</div>
+                  <div class="order-status pending">Pending</div>
+                </div>
+                <div class="order-item">
+                  <div class="order-info">
+                    <span class="order-id">#002</span>
+                    <span class="order-time">10:45 AM</span>
+                    <span class="order-customer">Jane Smith</span>
+                  </div>
+                  <div class="order-items">1x Americano, 1x Muffin</div>
+                  <div class="order-total">$8.50</div>
+                  <div class="order-status completed">Completed</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Analytics Tab -->
+            <div class="tab-panel" id="analytics">
+              <h3>Analytics Dashboard</h3>
+              <div class="analytics-grid">
+                <div class="analytics-card">
+                  <h4>Today's Sales</h4>
+                  <div class="metric">$342.50</div>
+                </div>
+                <div class="analytics-card">
+                  <h4>Orders Today</h4>
+                  <div class="metric">28</div>
+                </div>
+                <div class="analytics-card">
+                  <h4>Popular Item</h4>
+                  <div class="metric">Latte</div>
+                </div>
+                <div class="analytics-card">
+                  <h4>Customer Rating</h4>
+                  <div class="metric">4.8/5</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Settings Tab -->
+            <div class="tab-panel" id="settings">
+              <h3>Settings</h3>
+              <div class="settings-form">
+                <div class="setting-group">
+                  <label>Shop Name</label>
+                  <input type="text" value="BR Coffee Shop" />
+                </div>
+                <div class="setting-group">
+                  <label>Opening Hours</label>
+                  <input type="text" value="6:00 AM - 8:00 PM" />
+                </div>
+                <div class="setting-group">
+                  <label>Contact Email</label>
+                  <input type="email" value="hello@brcoffee.com" />
+                </div>
+                <button class="save-settings">Save Settings</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>BR</h3>
+            <p>Crafting exceptional coffee experiences since 2015</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#menu">Menu</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#">Facebook</a>
+              <a href="#">Instagram</a>
+              <a href="#">Twitter</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2023 BR Coffee Shop. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Load working fix first -->
+    <script src="working-fix.js"></script>
+    
+    <!-- Load other scripts after our fix -->
+    <script src="image-fallback.js"></script>
+    
+    <!-- Admin functionality -->
+    <script>
+      // Simple admin login functionality
+      document.addEventListener('DOMContentLoaded', function() {
+        const adminLink = document.getElementById('admin-link');
+        const adminPanel = document.getElementById('admin-panel');
+        const closeAdmin = document.getElementById('close-admin');
+        const adminLogin = document.getElementById('admin-login');
+        const adminDashboard = document.getElementById('admin-dashboard');
+        const loginForm = document.getElementById('login-form');
+        
+        const adminCredentials = {
+          username: 'admin',
+          password: 'br2023'
+        };
+        
+        if (adminLink && adminPanel) {
+          adminLink.addEventListener('click', function(e) {
+            e.preventDefault();
+            console.log('🔧 Opening admin panel');
+            adminPanel.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+          });
+        }
+        
+        if (closeAdmin && adminPanel) {
+          closeAdmin.addEventListener('click', function() {
+            console.log('🔧 Closing admin panel');
+            adminPanel.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+            // Reset to login state
+            if (adminLogin) adminLogin.classList.remove('hidden');
+            if (adminDashboard) adminDashboard.classList.add('hidden');
+            if (loginForm) loginForm.reset();
+          });
+        }
+        
+        // Close admin on overlay click
+        const adminOverlay = document.querySelector('.admin-overlay');
+        if (adminOverlay && adminPanel) {
+          adminOverlay.addEventListener('click', function() {
+            adminPanel.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+            if (adminLogin) adminLogin.classList.remove('hidden');
+            if (adminDashboard) adminDashboard.classList.add('hidden');
+            if (loginForm) loginForm.reset();
+          });
+        }
+        
+        if (loginForm) {
+          loginForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const username = document.getElementById('admin-username').value;
+            const password = document.getElementById('admin-password').value;
+            
+            if (username === adminCredentials.username && password === adminCredentials.password) {
+              console.log('✅ Admin login successful');
+              showNotification('Admin login successful!', 'success');
+              if (adminLogin) adminLogin.classList.add('hidden');
+              if (adminDashboard) adminDashboard.classList.remove('hidden');
+            } else {
+              showNotification('Invalid admin credentials. Try username: admin, password: br2023', 'error');
+            }
+          });
+        }
+        
+        console.log('✅ Admin functionality initialized');
+      });
+    </script>
+    
+    <!-- Disable conflicting scripts temporarily -->
+    <!-- <script src="script.js"></script> -->
+    <!-- <script src="cart-fix.js"></script> -->
+    
+    <!-- Inline test to verify cart functionality -->
+    <script>
+      // Test cart functionality immediately
+      document.addEventListener('DOMContentLoaded', function() {
+        console.log('🧪 Running inline cart test...');
+        
+        // Test if our functions exist
+        if (typeof addToCart === 'function') {
+          console.log('✅ addToCart function exists');
+          
+          // Test adding an item
+          try {
+            const testResult = addToCart('Test Item', 2.99);
+            console.log('Test add result:', testResult);
+            
+            if (testResult) {
+              console.log('✅ Cart functionality working!');
+            }
+          } catch (error) {
+            console.error('❌ Cart test failed:', error);
+          }
+        } else {
+          console.error('❌ addToCart function not found');
+        }
+        
+        // Add a temporary test button to hero section
+        const hero = document.querySelector('.hero-content');
+        if (hero) {
+          const testBtn = document.createElement('button');
+          testBtn.textContent = '🧪 Test Cart (Click Me!)';
+          testBtn.style.cssText = 'background: #28a745; color: white; padding: 10px 20px; border: none; border-radius: 5px; margin: 10px 0; cursor: pointer; font-weight: bold;';
+          testBtn.onclick = function() {
+            console.log('🧪 Manual test button clicked');
+            const result = addToCart('Manual Test Coffee', 3.99);
+            if (result) {
+              alert('✅ Cart is working! Test item added.');
+              this.textContent = '✅ Cart Works!';
+              this.style.background = '#007bff';
+            } else {
+              alert('❌ Cart not working');
+            }
+          };
+          hero.appendChild(testBtn);
+        }
+      });
+    </script>
+    
+
+    
+    <!-- Backup loading screen removal -->
+    <script>
+      // Immediate backup to remove loading screen
+      setTimeout(() => {
+        const loadingScreen = document.getElementById('loading-screen');
+        if (loadingScreen && !loadingScreen.classList.contains('fade-out')) {
+          loadingScreen.classList.add('fade-out');
+          setTimeout(() => {
+            if (loadingScreen.parentNode) {
+              loadingScreen.remove();
+            }
+          }, 500);
+        }
+      }, 2000); // Remove after 2 seconds as backup
+    </script>
+    
+
+  </body>
+</html>

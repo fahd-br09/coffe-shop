@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Button Test - BR Coffee Shop</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        background: #f5f5f5;
+      }
+      .test-card {
+        background: white;
+        padding: 20px;
+        margin: 10px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        display: inline-block;
+        width: 250px;
+      }
+      .test-button {
+        padding: 10px 15px;
+        margin: 5px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: 600;
+      }
+      .add-to-cart {
+        background: #8b4513;
+        color: white;
+      }
+      .buy-now {
+        background: transparent;
+        color: #8b4513;
+        border: 2px solid #8b4513;
+      }
+      .console-output {
+        background: #000;
+        color: #0f0;
+        padding: 10px;
+        margin: 20px 0;
+        border-radius: 5px;
+        font-family: monospace;
+        height: 200px;
+        overflow-y: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🧪 BR Coffee Shop - Button Test</h1>
+    <p>This page tests the Add to Cart and Buy Now functionality.</p>
+
+    <div class="test-card">
+      <h3>Test Espresso</h3>
+      <p>Price: $2.50</p>
+      <button
+        class="test-button add-to-cart"
+        data-name="Test Espresso"
+        data-price="2.50"
+      >
+        Add to Cart
+      </button>
+      <button
+        class="test-button buy-now"
+        data-name="Test Espresso"
+        data-price="2.50"
+      >
+        Buy Now
+      </button>
+    </div>
+
+    <div class="test-card">
+      <h3>Test Latte</h3>
+      <p>Price: $4.00</p>
+      <button
+        class="test-button add-to-cart"
+        data-name="Test Latte"
+        data-price="4.00"
+      >
+        Add to Cart
+      </button>
+      <button
+        class="test-button buy-now"
+        data-name="Test Latte"
+        data-price="4.00"
+      >
+        Buy Now
+      </button>
+    </div>
+
+    <div class="console-output" id="console-output">
+      <div>Console Output:</div>
+    </div>
+
+    <div>
+      <button onclick="testManualAdd()">Manual Test Add to Cart</button>
+      <button onclick="clearConsole()">Clear Console</button>
+      <button onclick="showCart()">Show Cart Contents</button>
+    </div>
+
+    <script>
+      // Simple cart for testing
+      let testCart = [];
+
+      // Override console.log to show in page
+      const originalLog = console.log;
+      const consoleOutput = document.getElementById("console-output");
+
+      console.log = function (...args) {
+        originalLog.apply(console, args);
+        const div = document.createElement("div");
+        div.textContent = args.join(" ");
+        consoleOutput.appendChild(div);
+        consoleOutput.scrollTop = consoleOutput.scrollHeight;
+      };
+
+      // Simple add to cart function for testing
+      function addToCart(name, price) {
+        console.log(`Adding to cart: ${name} - $${price}`);
+        testCart.push({ name, price, quantity: 1 });
+        console.log(`Cart now has ${testCart.length} items`);
+        return true;
+      }
+
+      // Simple notification function
+      function showNotification(message, type) {
+        console.log(`[${type.toUpperCase()}] ${message}`);
+        alert(`${type.toUpperCase()}: ${message}`);
+      }
+
+      // Test button event listeners
+      document.addEventListener("click", (e) => {
+        if (e.target.classList.contains("add-to-cart")) {
+          console.log("🛒 Add to cart button clicked");
+          const name = e.target.getAttribute("data-name");
+          const price = parseFloat(e.target.getAttribute("data-price"));
+
+          if (name && price) {
+            const success = addToCart(name, price);
+            if (success) {
+              e.target.style.background = "#28a745";
+              e.target.textContent = "Added!";
+              setTimeout(() => {
+                e.target.style.background = "#8B4513";
+                e.target.textContent = "Add to Cart";
+              }, 1500);
+              showNotification(`${name} added to cart!`, "success");
+            }
+          } else {
+            console.error("Missing data attributes");
+          }
+        }
+
+        if (e.target.classList.contains("buy-now")) {
+          console.log("💳 Buy now button clicked");
+          const name = e.target.getAttribute("data-name");
+          const price = parseFloat(e.target.getAttribute("data-price"));
+
+          if (name && price) {
+            addToCart(name, price);
+            showNotification(
+              `${name} added to cart. Would open checkout now.`,
+              "success"
+            );
+          } else {
+            console.error("Missing data attributes");
+          }
+        }
+      });
+
+      function testManualAdd() {
+        console.log("🧪 Manual test triggered");
+        addToCart("Manual Test Item", 5.99);
+      }
+
+      function clearConsole() {
+        consoleOutput.innerHTML = "<div>Console Output:</div>";
+      }
+
+      function showCart() {
+        console.log("🛒 Current cart contents:");
+        testCart.forEach((item, index) => {
+          console.log(`${index + 1}. ${item.name} - $${item.price}`);
+        });
+        console.log(`Total items: ${testCart.length}`);
+      }
+
+      console.log("🚀 Test page loaded successfully");
+      console.log("Click the buttons above to test functionality");
+    </script>
+  </body>
+</html>
